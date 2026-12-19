@@ -36,3 +36,5 @@ footer.plate{bottom:clamp(18px,4vw,40px);display:flex;gap:16px;align-items:cente
   font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--bone-dim)}
 
 :focus-visible{outline:2px solid #f4f6fb;outline-offset:2px;box-shadow:0 0 0 1px #0a0c10}
+/* .seg clips at its own border, so an outset ring never paints: use an inset ring in the button's own text colour */
+.seg :focus-visible{outline:2px solid currentColor;outline-offset:-4px;box-shadow:none}
